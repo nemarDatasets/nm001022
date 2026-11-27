@@ -1,0 +1,24 @@
+{
+  "TaskName": "Fixation",
+  "SamplingFrequency": 2000,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "HighpassFilter": {
+      "Type": "Butterworth",
+      "Order": 4,
+      "CornerFrequency (Hz)": 0.3
+    },
+    "LowpassFilter": {
+      "Type": "Butterworth",
+      "Order": 1,
+      "CornerFrequency (Hz)": 500
+    }
+  },
+  "Manufacturer": "Blackrock",
+  "InstitutionName": "Baylor College of Medicine",
+  "ECOGChannelCount": 94,
+  "iEEGReference": "white matter contact, n/a",
+  "ElectrodeManufacturer": "AdTech",
+  "RecordingType": "continuous"
+}

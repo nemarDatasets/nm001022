@@ -1,0 +1,15 @@
+{
+	"name": "Name of the electrode",
+	"x": "x position of the electrode in the brain of the subject",
+	"y": "y position of the electrode in the brain of the subject",
+	"z": "z position of the electrode in the brain of the subject",
+	"size": "Size of the electrode",
+	"hemisphere": {
+		"Description": "Specify the hemisphere in which the electrode is placed",
+		"Levels": {
+			"L": "Left hemisphere",
+			"R": "Right hemisphere"
+		}
+	},
+	"type": "ECOG strip OR depth OR mini"
+}

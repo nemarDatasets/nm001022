@@ -1,0 +1,7 @@
+
+Dataset corresponding to the following manuscript:
+<add manuscript link here>
+
+For accessibility all data is presented in the BIDS format in ecogTaskDemands-raw
+
+For faster reproducibility, preprocessed .mat files that could be loaded and run with the scripts are included in the derivatives.

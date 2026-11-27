@@ -1,0 +1,29 @@
+{
+  "Name": "taskDemandsECoG: IEEG BIDS Dataset",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "Acknowledgements": "The authors thank the patients and staff at the Baylor College of Medicine. The authors also thank Lupita Yanez and Kai Miller for their constructive feedback, Zhengjia Wang for rendering electrode coordinates, and Morgan Montoya for helping with the BIDS conversion of the dataset.",
+  "Funding": [
+    "NIH-NEI R01EY035533",
+    "NIH-NEI R01EY023336",
+    "NIH-NINDS R01NS065395"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Subjects The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine. (pmc_html:PMC13105061 (doi:10.1101/2025.04.23.648016))"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/tw2c3",
+    "https://doi.org/10.1101/2025.04.23.648016"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/tw2c3"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

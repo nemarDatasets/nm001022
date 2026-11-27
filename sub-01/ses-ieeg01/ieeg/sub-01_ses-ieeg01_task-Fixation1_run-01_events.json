@@ -1,0 +1,19 @@
+{
+ "onset": {
+    "Description": "Position of event marker in seconds relative to the start.",
+    "Units": "s"
+  },
+ "duration": {
+    "Description": "Duration of the event in seconds.",
+    "Units": "s"
+  },
+  "sample_start": {
+    "Description": "start time in samples"
+  },
+  "stimID": {
+    "Description":  "stimulus code"
+  },
+  "trial_type": {
+    "Description": "stimulus type"
+  }
+}

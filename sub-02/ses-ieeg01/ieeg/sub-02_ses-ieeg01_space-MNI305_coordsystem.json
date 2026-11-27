@@ -1,0 +1,7 @@
+{
+    "iEEGCoordinateSystem": "MNI305",
+    "iEEGCoordinateUnits": "mm",
+    "iEEGCoordinateSystemDescription": "Also known as avg305",
+    "iEEGCoordinateProcessingDescription": "none",
+    "iEEGCoordinateProcessingReference": "Evans, A.C., Collins, D.L., Mills, S.R., Brown, E.D., Kelly, R.L., Peters, T.M., 1993. 3D statis- tical neuroanatomical models from 305 MRI volumes. Proc IEEE-Nuclear Science Symposium and Medical Imaging Conference, pp. 1813–1817"
+}

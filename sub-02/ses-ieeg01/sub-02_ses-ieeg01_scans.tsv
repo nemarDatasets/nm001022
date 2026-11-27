@@ -1,0 +1,5 @@
+filename	set	run
+ieeg/sub-02_ses-ieeg01_task-Fixation1_run-01_ieeg.eeg	1	1
+ieeg/sub-02_ses-ieeg01_task-Categorization1_run-01_ieeg.eeg	1	1
+ieeg/sub-02_ses-ieeg01_task-Fixation1_run-02_ieeg.eeg	1	2
+ieeg/sub-02_ses-ieeg01_task-Categorization1_run-02_ieeg.eeg	1	2
