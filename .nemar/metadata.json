@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1101/2025.04.23.648016",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001022",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001022",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NIH-NEI",
+      "award_number": "R01EY035533"
+    },
+    {
+      "funder_name": "NIH-NEI",
+      "award_number": "R01EY023336"
+    },
+    {
+      "funder_name": "NIH-NINDS",
+      "award_number": "R01NS065395"
+    }
+  ],
+  "title": "taskDemandsECoG: IEEG BIDS Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "2.12 GB (17 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains intracranial EEG (electrocorticography) recordings from human patients at Baylor College of Medicine, organized in BIDS format. It accompanies the preprint 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex' (https://doi.org/10.1101/2025.04.23.648016), which dissociates stimulus encoding from task demands in responses of human visual cortex. Source data are also available at https://osf.io/tw2c3. Preprocessed .mat files are provided in the derivatives for faster reproduction of the analyses.",
+  "keywords": [
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "human visual cortex"
+    },
+    {
+      "term": "task demands"
+    },
+    {
+      "term": "stimulus encoding"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    }
+  ],
+  "source_hash": "8d77a7ea6267d0065a4e831d244efbd762daa9f6b52e7751cbca18dca7ddf97f"
+}
