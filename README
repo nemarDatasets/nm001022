@@ -1,3 +1,5 @@
+# taskDemandsECoG: IEEG BIDS Dataset
+
 
 Dataset corresponding to the following manuscript:
 <add manuscript link here>
@@ -5,3 +7,12 @@ Dataset corresponding to the following manuscript:
 For accessibility all data is presented in the BIDS format in ecogTaskDemands-raw
 
 For faster reproducibility, preprocessed .mat files that could be loaded and run with the scripts are included in the derivatives.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Subjects The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine. (pmc_html:PMC13105061 (doi:10.1101/2025.04.23.648016)).
+
+## At a glance
+
+- 2 participant(s); task(s): Categorization1, Categorization2, Fixation1, Fixation2 (conversion is signal-identical; details in Conversion below).
