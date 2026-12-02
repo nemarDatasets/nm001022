@@ -1,9 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "taskDemandsECoG: IEEG BIDS Dataset",
+  "description": "Intracranial EEG (ECoG) recordings from 2 human patients at Baylor College of Medicine, collected during visual categorization and fixation tasks (Categorization1, Categorization2, Fixation1, Fixation2). The dataset supports analysis of how stimulus encoding and task demands shape responses in human visual cortex, as described in Qadir et al. (2025), 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex'. Data are organized in BIDS format, with preprocessed .mat files provided in the derivatives for faster reproducibility.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {}
   },
+  "keywords": [
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "visual cortex"
+    },
+    {
+      "term": "task demands"
+    },
+    {
+      "term": "categorization"
+    },
+    {
+      "term": "stimulus encoding"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1101/2025.04.23.648016",
@@ -35,14 +65,11 @@
       "award_number": "R01NS065395"
     }
   ],
-  "title": "taskDemandsECoG: IEEG BIDS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "2.12 GB (17 files)"
   ],
@@ -54,31 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains intracranial EEG (electrocorticography) recordings from human patients at Baylor College of Medicine, organized in BIDS format. It accompanies the preprint 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex' (https://doi.org/10.1101/2025.04.23.648016), which dissociates stimulus encoding from task demands in responses of human visual cortex. Source data are also available at https://osf.io/tw2c3. Preprocessed .mat files are provided in the derivatives for faster reproduction of the analyses.",
-  "keywords": [
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "human visual cortex"
-    },
-    {
-      "term": "task demands"
-    },
-    {
-      "term": "stimulus encoding"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    }
-  ],
-  "source_hash": "8d77a7ea6267d0065a4e831d244efbd762daa9f6b52e7751cbca18dca7ddf97f"
+  "source_hash": "9d282fe3da5032f95a580aa3c08dade47e828bf8504373751a1d3f29a3f7117e"
 }
