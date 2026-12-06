@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "taskDemandsECoG: IEEG BIDS Dataset",
-  "description": "Intracranial EEG (ECoG) recordings from 2 human patients at Baylor College of Medicine, collected during visual categorization and fixation tasks (Categorization1, Categorization2, Fixation1, Fixation2). The dataset supports analysis of how stimulus encoding and task demands shape responses in human visual cortex, as described in Qadir et al. (2025), 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex'. Data are organized in BIDS format, with preprocessed .mat files provided in the derivatives for faster reproducibility.",
+  "description": "Intracranial EEG (ECoG) recordings from two human patients at Baylor College of Medicine, collected during visual categorization and fixation tasks. The dataset supports investigation of how stimulus encoding and task demands shape responses in human visual cortex, as described in Qadir et al. (2025), 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex' (doi:10.1101/2025.04.23.648016). Data are provided in BIDS format, with preprocessed .mat files in the derivatives for reproducing the analyses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,6 +19,9 @@
       "term": "intracranial EEG"
     },
     {
+      "term": "human"
+    },
+    {
       "term": "visual cortex"
     },
     {
@@ -31,7 +34,18 @@
       "term": "stimulus encoding"
     },
     {
-      "term": "BIDS"
+      "term": "fixation"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -81,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9d282fe3da5032f95a580aa3c08dade47e828bf8504373751a1d3f29a3f7117e"
+  "source_hash": "b03e2c5cd019fbbf052c33802a0c0c0b24409c7cb99747d562c63c6df0a94234"
 }
