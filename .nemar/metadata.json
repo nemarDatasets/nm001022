@@ -2,16 +2,13 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "taskDemandsECoG: IEEG BIDS Dataset",
-  "description": "Intracranial EEG (ECoG) recordings from two human patients at Baylor College of Medicine, collected during visual categorization and fixation tasks. The dataset supports investigation of how stimulus encoding and task demands shape responses in human visual cortex, as described in Qadir et al. (2025), 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex' (doi:10.1101/2025.04.23.648016). Data are provided in BIDS format, with preprocessed .mat files in the derivatives for reproducing the analyses.",
+  "description": "This dataset contains intracranial EEG (electrocorticography) recordings from 2 human participants at Baylor College of Medicine, collected to study how stimulus encoding and task demands shape responses in visual cortex. Participants performed categorization and fixation tasks. The data are provided in BIDS format, along with preprocessed .mat files in the derivatives for faster reproduction of analyses. The dataset accompanies the manuscript 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex' (https://doi.org/10.1101/2025.04.23.648016).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {}
   },
   "keywords": [
-    {
-      "term": "ECoG"
-    },
     {
       "term": "electrocorticography"
     },
@@ -20,6 +17,9 @@
     },
     {
       "term": "human"
+    },
+    {
+      "term": "vision"
     },
     {
       "term": "visual cortex"
@@ -32,20 +32,6 @@
     },
     {
       "term": "stimulus encoding"
-    },
-    {
-      "term": "fixation"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -89,11 +75,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b03e2c5cd019fbbf052c33802a0c0c0b24409c7cb99747d562c63c6df0a94234"
+  "source_hash": "17b82ddbf57c572f6c9fa66208b4a68e12df17620ba9bded50fae9c970938571"
 }
