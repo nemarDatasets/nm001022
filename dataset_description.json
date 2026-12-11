@@ -12,9 +12,9 @@
     "NIH-NEI R01EY023336",
     "NIH-NINDS R01NS065395"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
-    "Subjects The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine. (pmc_html:PMC13105061 (doi:10.1101/2025.04.23.648016))"
+    "Subjects The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine.)"
   ],
   "ReferencesAndLinks": [
     "https://osf.io/tw2c3",
@@ -22,7 +22,8 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/tw2c3"
+      "URL": "https://osf.io/tw2c3",
+      "Version": "osf-tw2c3-2026-11-04"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."

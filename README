@@ -15,4 +15,4 @@ For faster reproducibility, preprocessed .mat files that could be loaded and run
 
 ## At a glance
 
-- 2 participant(s); task(s): Categorization1, Categorization2, Fixation1, Fixation2 (conversion is signal-identical; details in Conversion below).
+- 2 participant(s); task(s): Categorization1, Categorization2, Fixation1, Fixation2 (conversion is BIDS-converted; details in Conversion below).
