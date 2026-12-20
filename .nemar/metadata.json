@@ -1,25 +1,76 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "taskDemandsECoG: IEEG BIDS Dataset",
-  "description": "This dataset contains intracranial EEG (electrocorticography) recordings from 2 human participants at Baylor College of Medicine, collected to study how stimulus encoding and task demands shape responses in visual cortex. Participants performed categorization and fixation tasks. The data are provided in BIDS format, along with preprocessed .mat files in the derivatives for faster reproduction of analyses. The dataset accompanies the manuscript 'Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex' (https://doi.org/10.1101/2025.04.23.648016).",
+  "description": "Intracranial EEG (ECoG) recordings from two patients with implanted electrodes at Baylor College of Medicine, collected during categorization and fixation tasks. The dataset supports investigation of how task demands modulate stimulus encoding and neural representations in human visual cortex. Data are organized in BIDS with BrainVision recordings sampled at 2000 Hz, events, and electrode coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Qadir, Z.": {
+      "orcid": "0009-0003-7334-2466",
+      "affiliations": [
+        {
+          "name": "Graduate School of Biomedical Sciences, Mayo Clinic, USA"
+        },
+        {
+          "name": "Department of Physiology and Biomedical Engineering, Mayo Clinic, USA"
+        }
+      ]
+    },
+    "Huang, H.": {
+      "orcid": "0000-0002-0540-697X",
+      "affiliations": [
+        {
+          "name": "Medical Scientist Training Program, Mayo Clinic, USA"
+        }
+      ]
+    },
+    "Ozker, M.": {
+      "orcid": "0000-0001-7472-4528",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Baylor College of Medicine, USA"
+        }
+      ]
+    },
+    "Yoshor, D.": {},
+    "Beauchamp, M.": {
+      "orcid": "0000-0002-7599-9934",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Baylor College of Medicine, USA"
+        }
+      ]
+    },
+    "Kay, K.": {
+      "orcid": "0000-0001-6604-9155",
+      "affiliations": [
+        {
+          "name": "Center for Magnetic Resonance Research, Department of Radiology, University of Minnesota, USA"
+        }
+      ]
+    },
+    "Hermes, D.": {
+      "orcid": "0000-0002-8683-8909",
+      "affiliations": [
+        {
+          "name": "Department of Physiology and Biomedical Engineering, Mayo Clinic, USA"
+        }
+      ]
+    }
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "iEEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "ECoG"
     },
     {
-      "term": "human"
-    },
-    {
-      "term": "vision"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "visual cortex"
@@ -29,9 +80,6 @@
     },
     {
       "term": "categorization"
-    },
-    {
-      "term": "stimulus encoding"
     }
   ],
   "related_identifiers": [
@@ -83,5 +131,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "17b82ddbf57c572f6c9fa66208b4a68e12df17620ba9bded50fae9c970938571"
+  "methods_description": "Eight BrainVision iEEG recordings (about 0.72 hours total) were acquired at 2000 Hz from two participants across Categorization1, Categorization2, Fixation1, and Fixation2 tasks. Subject sub-01 had 94 channels and sub-02 had 122 channels. Electrode coordinates are provided in electrodes.tsv files.",
+  "source_hash": "d3eade9aaa71c908de20cc483523caa5bf8843f5a32a99c6799d5d766b7422a1"
 }
