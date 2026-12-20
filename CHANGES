@@ -1,3 +1,6 @@
+1.0.5	2026-12-20
+  - Removed unused handedness field from participants.json so keys match participants.tsv columns.
+
 1.0.4	2026-12-20
   - Correct dataset authors and ethics approval text, and bump dataset metadata to version 1.0.4.
   - Replace stale README boilerplate with the publication/source links, verified recording inventory, channel/sampling details, and actual directory layout.
