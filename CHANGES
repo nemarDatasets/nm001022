@@ -1,14 +1,19 @@
-1.0.3 2026-12-11
+1.0.4	2026-12-20
+  - Correct dataset authors and ethics approval text, and bump dataset metadata to version 1.0.4.
+  - Replace stale README boilerplate with the publication/source links, verified recording inventory, channel/sampling details, and actual directory layout.
+  - Regenerate the official CC-BY-4.0 LICENSE.
+
+1.0.3	2026-12-11
   - Cure .gitattributes, metadata/SourceDatasets version, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
 
-1.0.2 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.2	2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record and paper.
 
-1.0.1 2026-12-02
+1.0.1	2026-12-02
   - Enrichment: README H1 title inserted.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-11-27
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+1.0.0	2026-11-27
+  - Prepared clean BIDS release (CC-BY-4.0, verified ethics, privacy-sanitized).
