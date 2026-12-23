@@ -1,3 +1,8 @@
+1.0.6	2026-12-23
+  - Removed the free-text misc_comments column (participant health information) from participants.tsv and participants.json.
+  - EthicsApprovals is now the exact sentence from the preprint.
+  - Added Source (with the licence evidence), Ethics and age-discrepancy notes to README.
+
 1.0.5	2026-12-20
   - Removed unused handedness field from participants.json so keys match participants.tsv columns.
 

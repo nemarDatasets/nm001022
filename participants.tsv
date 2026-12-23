@@ -1,3 +1,3 @@
-participant_id	age	sex	misc_comments
-sub-01	23	F	Patient has hearing disability and used her right hearing aid during the experiments. She has very good lip-reading skills
-sub-02	45	F	n/a
+participant_id	age	sex
+sub-01	23	F
+sub-02	45	F

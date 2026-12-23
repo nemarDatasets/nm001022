@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "anonymized participant IDs of XP2 dataset"
+    "Description": "BIDS participant label"
   },
   "age": {
     "Description": "age of the participant",
@@ -12,8 +12,5 @@
       "M": "male",
       "F": "female"
     }
-  },
-  "misc_comments": {
-    "Description": "Miscellaneous comments on study, interview, methodology relevant to this form data"
   }
 }

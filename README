@@ -2,10 +2,17 @@
 
 Dataset corresponding to the publication [Task demands modulate neural representations in human intracranial electroencephalography](https://doi.org/10.1101/2025.04.23.648016) (PMC13105061) and the [OSF source record](https://osf.io/tw2c3).
 
-## Licence and ethics
+## Source
 
-- This deposit is licensed under CC-BY-4.0.
-- The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine (PMC13105061, doi:10.1101/2025.04.23.648016).
+OSF project https://osf.io/tw2c3 (folder `ecogTaskDemands-raw`, retrieved 2026-11-04). The OSF project page sets no licence; the licence field of the release's own `dataset_description.json` reads "CC BY", recorded here as CC-BY-4.0.
+
+## Ethics
+
+Quoted from the preprint (https://doi.org/10.1101/2025.04.23.648016): "The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine."
+
+## Known discrepancy
+
+`participants.tsv` gives the ages in the OSF release (23 and 45 years); the preprint reports 30 and 52 years. A free-text health comment column in the upstream table is not included.
 
 ## At a glance
 
