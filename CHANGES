@@ -1,4 +1,5 @@
 1.0.6	2026-12-23
+  - Removed recording dates (acq_time) from the session tables.
   - Removed the free-text misc_comments column (participant health information) from participants.tsv and participants.json.
   - EthicsApprovals is now the exact sentence from the preprint.
   - Added Source (with the licence evidence), Ethics and age-discrepancy notes to README.
