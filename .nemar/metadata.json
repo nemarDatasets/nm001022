@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "taskDemandsECoG: IEEG BIDS Dataset",
-  "description": "An intracranial EEG (ECoG) dataset from two patients with implanted electrodes at Baylor College of Medicine, recorded while participants performed categorization and fixation tasks. The recordings were collected to study how task demands modulate stimulus encoding and neural representations in human visual cortex. The data are organized in BIDS with BrainVision recordings, events, and electrode coordinates.",
-  "methods_description": "Eight BrainVision iEEG recordings sampled at 2000 Hz were acquired from 2 participants (94 and 122 channels) across Categorization1, Categorization2, Fixation1, and Fixation2 tasks. Electrode coordinates are provided in electrodes.tsv files.",
+  "description": "This dataset contains intracranial EEG (ECoG) recordings from two patients with implanted electrodes, collected at Baylor College of Medicine. Recordings were acquired during categorization and fixation tasks to study how task demands modulate neural representations in human visual cortex. The data are organized in iEEG-BIDS format with electrode coordinates and events.",
+  "methods_description": "BrainVision iEEG recordings sampled at 2000 Hz from two participants (94 and 122 channels) across Categorization1, Categorization2, Fixation1, and Fixation2 tasks, with electrode coordinates provided.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -131,5 +131,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "69a10bd558f67e0042d75909ddddcd79fabf50c0851368e2c46d2a43f011295e"
+  "source_hash": "a538164d3657141517e9c27d81837ea42532fb6932a3d6e641b43f6181593063"
 }
