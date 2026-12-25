@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "taskDemandsECoG: IEEG BIDS Dataset",
-  "description": "This dataset contains intracranial EEG (ECoG) recordings from two patients, collected at Baylor College of Medicine, to study how task demands shape neural responses in human visual cortex. Recordings were made at 2000 Hz during categorization and fixation tasks, with electrode coordinates provided. It is organized in iEEG-BIDS format and corresponds to a study dissociating stimulus encoding from task demands.",
-  "methods_description": "BrainVision iEEG recordings sampled at 2000 Hz were acquired from 2 patients (94 and 122 channels) across Categorization1, Categorization2, Fixation1, and Fixation2 tasks, totaling about 0.72 hours across 8 recordings. Electrode coordinates are provided in electrodes.tsv files.",
+  "pipeline_stage": "enriched",
+  "title": "taskDemandsECoG (Qadir et al., 2026)",
+  "description": "Intracranial EEG (ECoG) recordings from two patients at Baylor College of Medicine, collected while participants viewed visual stimuli during categorization tasks and fixation tasks. The dataset supports investigation of how task demands modulate stimulus encoding and neural representations in human visual cortex. It includes BrainVision iEEG recordings sampled at 2000 Hz, event files, and electrode coordinates in BIDS format.",
+  "methods_description": "Eight BrainVision iEEG recordings (about 0.72 hours total) were acquired at 2000 Hz from two patients, with 94 and 122 channels respectively. Tasks were Categorization1, Categorization2, Fixation1 and Fixation2. Electrode coordinates are provided as electrodes.tsv files.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -62,26 +62,22 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "ECoG"
     },
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "visual cortex"
     },
     {
       "term": "task demands"
     },
     {
-      "term": "categorization"
+      "term": "stimulus encoding"
     },
     {
-      "term": "stimulus encoding"
+      "term": "categorization"
     }
   ],
   "related_identifiers": [
@@ -143,5 +139,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "40dab94d308de4627693cf94e3576ab2adb50011a4ab9d4f691b6405aac6c7bf"
+  "source_hash": "bb4a569dc3de1fa3c61ce99397a73d98144c69790cc342e75fa6be0bb4efd6a7"
 }
