@@ -1,5 +1,5 @@
 {
-  "Name": "taskDemandsECoG: IEEG BIDS Dataset",
+  "Name": "taskDemandsECoG (Qadir et al., 2026)",
   "BIDSVersion": "1.11.1",
   "DatasetType": "raw",
   "License": "CC-BY-NC-SA-4.0",
@@ -18,7 +18,7 @@
     "NIH-NEI R01EY023336",
     "NIH-NINDS R01NS065395"
   ],
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "EthicsApprovals": [
     "The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine."
   ],

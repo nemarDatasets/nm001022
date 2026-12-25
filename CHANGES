@@ -1,3 +1,6 @@
+1.0.8	2026-12-25
+  - Name now uses the OSF record title (taskDemandsECoG) with an author-year suffix.
+
 1.0.7	2026-12-25
   - Licence changed from CC-BY-4.0 to CC-BY-NC-SA-4.0, following the OSF project licence set on 2026-12-23.
   - Added the OSF DOI and the journal article reference.
