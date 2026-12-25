@@ -2,7 +2,7 @@
   "Name": "taskDemandsECoG: IEEG BIDS Dataset",
   "BIDSVersion": "1.11.1",
   "DatasetType": "raw",
-  "License": "CC-BY-4.0",
+  "License": "CC-BY-NC-SA-4.0",
   "Authors": [
     "Qadir, Z.",
     "Huang, H.",
@@ -18,17 +18,19 @@
     "NIH-NEI R01EY023336",
     "NIH-NINDS R01NS065395"
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "EthicsApprovals": [
     "The experimental protocol was approved by the Institutional Review Board of the Baylor College of Medicine."
   ],
   "ReferencesAndLinks": [
     "https://osf.io/tw2c3",
-    "https://doi.org/10.1101/2025.04.23.648016"
+    "https://doi.org/10.1101/2025.04.23.648016",
+    "https://doi.org/10.1152/jn.90115.2026"
   ],
   "SourceDatasets": [
     {
       "URL": "https://osf.io/tw2c3",
+      "DOI": "10.17605/OSF.IO/TW2C3",
       "Version": "osf-tw2c3-2026-11-04"
     }
   ],

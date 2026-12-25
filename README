@@ -4,7 +4,13 @@ Dataset corresponding to the publication [Task demands modulate neural represent
 
 ## Source
 
-OSF project https://osf.io/tw2c3 (folder `ecogTaskDemands-raw`, retrieved 2026-11-04). The OSF project page sets no licence; the licence field of the release's own `dataset_description.json` reads "CC BY", recorded here as CC-BY-4.0.
+OSF project "taskDemandsECoG", https://osf.io/tw2c3, https://doi.org/10.17605/OSF.IO/TW2C3 (folder `ecogTaskDemands-raw`, retrieved 2026-11-04).
+
+## Licence
+
+CC-BY-NC-SA-4.0. The OSF project licence was set to "CC-BY Attribution-NonCommercial-ShareAlike 4.0 International" on 2026-12-23, after the files were retrieved. The `dataset_description.json` inside the OSF release reads "CC BY". This deposit follows the more restrictive project licence; earlier versions of this deposit said CC-BY-4.0.
+
+The OSF README now cites the article: Qadir et al., "Dissociating stimulus encoding and task demands in ECoG responses from human visual cortex", J Neurophysiol, https://doi.org/10.1152/jn.90115.2026.
 
 ## Ethics
 
@@ -23,7 +29,7 @@ Quoted from the preprint (https://doi.org/10.1101/2025.04.23.648016): "The exper
 
 ## Directory layout
 
-- `LICENSE` — CC-BY-4.0 license text.
+- `LICENSE` — CC-BY-NC-SA-4.0 license text.
 - `dataset_description.json` — dataset metadata.
 - `participants.tsv` and `participants.json` — participant data and column definitions.
 - `CHANGES` — release history.
