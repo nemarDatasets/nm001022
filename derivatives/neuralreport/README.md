@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `taskDemandsECoG: IEEG BIDS Dataset`.
+Automated signal quality and feasibility summary for `taskDemandsECoG (Qadir et al., 2026)`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG
