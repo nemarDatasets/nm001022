@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "taskDemandsECoG (Qadir et al., 2026)",
-  "description": "Intracranial EEG (ECoG) recordings from two patients at Baylor College of Medicine, collected while participants viewed visual stimuli during categorization tasks and fixation tasks. The dataset supports investigation of how task demands modulate stimulus encoding and neural representations in human visual cortex. It includes BrainVision iEEG recordings sampled at 2000 Hz, event files, and electrode coordinates in BIDS format.",
-  "methods_description": "Eight BrainVision iEEG recordings (about 0.72 hours total) were acquired at 2000 Hz from two patients, with 94 and 122 channels respectively. Tasks were Categorization1, Categorization2, Fixation1 and Fixation2. Electrode coordinates are provided as electrodes.tsv files.",
+  "title": "taskDemandsECoG: intracranial EEG from human visual cortex in two patients during categorization and fixation tasks (Qadir et al., 2026)",
+  "description": "Intracranial EEG (ECoG) recordings from human visual cortex in two patients performing categorization and fixation tasks. The dataset supports investigation of how task demands modulate stimulus encoding and neural representations in visual cortex. It includes BrainVision iEEG recordings sampled at 2000 Hz, event files, and electrode coordinates for 8 recordings across 2 subjects.",
+  "methods_description": "Eight BrainVision iEEG recordings (about 0.72 hours total) were acquired at 2000 Hz from two patients, with 94 and 122 channels respectively, during Categorization1, Categorization2, Fixation1 and Fixation2 tasks. Electrode coordinates are provided per subject. The protocol was approved by the Baylor College of Medicine IRB.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -62,10 +62,12 @@
   },
   "keywords": [
     {
-      "term": "ECoG"
+      "term": "intracranial EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "visual cortex"
@@ -74,10 +76,10 @@
       "term": "task demands"
     },
     {
-      "term": "stimulus encoding"
+      "term": "categorization"
     },
     {
-      "term": "categorization"
+      "term": "fixation"
     }
   ],
   "related_identifiers": [
@@ -127,7 +129,7 @@
     "ieeg"
   ],
   "sizes": [
-    "2.12 GB (17 files)"
+    "2.12 GB (9 files)"
   ],
   "formats": [
     ".eeg",
@@ -139,5 +141,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bb4a569dc3de1fa3c61ce99397a73d98144c69790cc342e75fa6be0bb4efd6a7"
+  "source_hash": "29a26f0cb70fcda3d523adaa112c7525ab4a62a477e55bb333a81483e57497ec"
 }
