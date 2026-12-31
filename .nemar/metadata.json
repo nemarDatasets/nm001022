@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "taskDemandsECoG: intracranial EEG from human visual cortex in two patients during categorization and fixation tasks (Qadir et al., 2026)",
-  "description": "Intracranial EEG (ECoG) recordings from human visual cortex in two patients performing categorization and fixation tasks. The dataset supports investigation of how task demands modulate stimulus encoding and neural representations in visual cortex. It includes BrainVision iEEG recordings sampled at 2000 Hz, event files, and electrode coordinates for 8 recordings across 2 subjects.",
-  "methods_description": "Eight BrainVision iEEG recordings (about 0.72 hours total) were acquired at 2000 Hz from two patients, with 94 and 122 channels respectively, during Categorization1, Categorization2, Fixation1 and Fixation2 tasks. Electrode coordinates are provided per subject. The protocol was approved by the Baylor College of Medicine IRB.",
+  "description": "This dataset contains intracranial EEG (ECoG) recordings from human visual cortex in two patients performing categorization and fixation tasks. It was collected to dissociate stimulus encoding from task-demand effects in neural responses. The data are organized in BIDS with BrainVision recordings sampled at 2000 Hz, event files, and electrode coordinates.",
+  "methods_description": "Intracranial EEG was recorded at 2000 Hz in two patients (94 and 122 channels) across Categorization1, Categorization2, Fixation1, and Fixation2 tasks, stored as BrainVision files with electrode coordinates.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -141,5 +141,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "29a26f0cb70fcda3d523adaa112c7525ab4a62a477e55bb333a81483e57497ec"
+  "source_hash": "4227376e77fb17b53479f2ee1642ed9409a3450fc76e94fc511786cb079bbe90"
 }
